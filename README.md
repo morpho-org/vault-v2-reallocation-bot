@@ -133,3 +133,9 @@ pnpm reallocate
 ```
 
 This command will start the bot.
+
+## Community alternative
+
+[Reactive Network's event-driven reallocation bot](https://github.com/Reactive-Network/morpho-vault-v2-reallocation) ports both strategies and can trigger reallocations on vault deposits and withdrawals via Reactive Network.
+
+This third-party implementation is not maintained or audited by Morpho. Curators should review it before granting its contract allocator permissions on a vault.
